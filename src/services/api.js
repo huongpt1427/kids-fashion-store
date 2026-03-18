@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:5000/api";
+const BASE_URL = "https://kids-fashion-backend-vnh1.onrender.com/api";
 
 export const api = {
   getProducts: async (params = {}) => {
